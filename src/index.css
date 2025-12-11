@@ -12,3 +12,9 @@ body {
   display: none;
 
 }
+
+/* Make the native date input calendar icon appear white in WebKit browsers */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1) brightness(200%);
+  cursor: pointer;
+}
